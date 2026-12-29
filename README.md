@@ -60,7 +60,7 @@ sudo docker compose up -d
 sudo docker compose ps #Wait until all 3 containers show HEALTHY
 
 # Print Dashboard 'admin' Password
-sudo grep '^WAZUH\_INDEXER\_ADMIN\_PASSWORD=' config/credentials/indexer.env | cut -d= -f2-
+sudo grep '^WAZUH_INDEXER_ADMIN_PASSWORD=' config/credentials/indexer.env | cut -d= -f2-
 ```
 Access the Dashboard at `https://127.0.0.1` (accept the self-signed certificate warning).
 

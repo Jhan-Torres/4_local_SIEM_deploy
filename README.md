@@ -30,4 +30,4 @@ The lab runs on a **single-node Wazuh 5.0 stack** alongside a containerized Linu
 ├── .gitignore 			# Excludes cloned wazuh-docker/, PKI keys, and .env credentials
 └── README.md 			# Project documentation and lifecycle runbook
 ```
-Note:The **wazuh-docker/** directory is intentionally excluded via **.gitignore** to avoid nested Git repositories and to prevent leaking generated Root CA keys or* **.env** credentials.
+Note:The **wazuh-docker/** directory is intentionally excluded via **.gitignore** to avoid nested Git repositories and to prevent leaking generated Root CA keys or **.env** credentials.

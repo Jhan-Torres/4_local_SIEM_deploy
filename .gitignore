@@ -1,0 +1,19 @@
+# Upstream Wazuh Docker repository (cloned during setup)
+wazuh-docker/
+
+# Credentials, environment files, and enrollment tokens
+*.env
+.env*
+*credentials*
+
+# PKI, Root CA, and TLS certificates/keys
+wazuh-ca/
+wazuh-certificates/
+*.pem 
+*.key
+*.crt
+*.csr
+
+# OS & Editor files
+.DS_Store
+*.swp
